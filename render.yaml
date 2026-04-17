@@ -1,13 +1,15 @@
 services:
   - type: web
-    name: healthgap-ai-erraticboy
+    name: healthgap-ai
     env: node
     plan: free
-    rootDir: "OneDrive/Documents/google"
+    rootDir: .
     buildCommand: npm install && npm run build
     startCommand: npm start
     envVars:
       - key: NODE_VERSION
         value: "20"
       - key: PORT
-        value: "10000"
+        value: "3000"
+      - key: GEMINI_API_KEY
+        sync: false
